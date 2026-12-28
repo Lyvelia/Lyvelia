@@ -21,8 +21,8 @@ Gamer in my free time, mostly gacha and Steam games.
 ### GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lyvelia&show_icons=true&rank_icon=github&include_all_commits=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9&border_color=30363D&custom_title=My%20GitHub%20Statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lyvelia&layout=compact&langs_count=8&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=30363D&custom_title=Languages%20Across%20My%20Projects" />
+  <img height="170" src="./profile/stats.svg" alt="GitHub statistics" />
+  <img height="170" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
